@@ -54,4 +54,5 @@
 
 -------------------
 
+http://pan.jczn1688.com/directlink/1/HMI%20display/JC8012P4A1C_I_W_Y.zip
 
